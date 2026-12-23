@@ -66,3 +66,5 @@ body,.app-shell{height:var(--tg-vh,var(--app-vh))}
 .pet-photo[role="button"]{cursor:pointer}
 .welcome-note{display:block;margin:16px auto 0;color:var(--muted);font-size:12px;line-height:1.4;opacity:.85}
 @media(max-width:599px){.welcome-note{font-size:11px;margin-top:12px}}
+
+.manage-item{min-width:0}.manage-actions{display:flex;justify-content:space-around;gap:6px;margin-top:3px;background:rgba(255,255,255,.72);border-radius:0 0 16px 16px}.manage-actions .text-action{flex:1;margin:0;padding:10px 6px;min-height:42px}.manage-actions .delete-btn{color:var(--berry)}
